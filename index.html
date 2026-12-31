@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Jeffrey Ni's Portfolio!</title>
+    <meta name="description" content="Welcome to Jeffrey Ni's Portfolio! About me, my projects, education, and personal experience.">
+
+    <!--Fira Code font - my fav!-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <!--Header bar / navigation-->
+    <header class="bar">
+        <a class="name" href="#intro">Jeffrey Ni</a>
+        <nav aria-label="Sections">
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#homelab">Homelab</a>
+            <a href="#programming">Programming</a>
+            <a href="#research">Research</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <main id="main">
+        <section id="intro" class="intro">
+            <!--Introduction-->
+            <div class="intro-text">
+                <h1>Hey! I'm Jeffrey.</h1>
+                <h3>(Call me <b>Jeff</b> though!)</h3>
+                <p class="lede">I'm currently a senior in high school, committed to MIT <i>(yay!)</i>, and passionate in studying computer engineering, computer science, and mathematics!</p>
+            </div>
+
+            <!--Photo deck-->
+            <div class="deck" role="group" aria-roledescription="photo deck" aria-label="Photos">
+                <div class="cards" id="cards"></div>
+                <div class="deck-controls">
+                    <button type="button" id="prev">Previous</button>
+                    <p id="deck-count" aria-live="polite"></p>
+                    <button type="button" id="next">Next</button>
+                </div>
+            </div>
+        </section>
+
+        <!--Links-->
+        <section id="links" class="links" aria-label="My links">
+            <ul id="link-list"></ul>
+        </section>
+
+        <!--About Me-->
+        <section id="about" class="block">
+            <div class="title">
+                <h2>About Me</h2>
+            </div>
+            <div class="entries">
+                <article>
+                    <h3>Who am I?</h3>
+                    <p>I am currently a high-school senior attending the <a href=""><i>Marine Academy of Technology and Environmental Science</i></a> (MATES for short), and I have a strong passion in everything computers and mathematics. I plan to double-major in Courses 6-5 and 18 at the <a href=""><i>Massachusetts Institute of Technology</i></a> (MIT for short). <a href="https://catalog.mit.edu/subjects/" target="_blank">[Wait, why are majors referred to as numbers?]</a></p>
+                    <p>Take a peek at the fun facts section to know a bit more about me!</p>
+                </article>
+                <article>
+                    <h3>Fun Facts!</h3>
+                    <ul class="facts">
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
