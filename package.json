@@ -1,0 +1,39 @@
+{
+    "name": "portfolio",
+    "version": "1.0.0",
+    "description": "My portfolio website",
+    "main": "main.js",
+    "scripts": {
+        "devel": "concurrently -k -n sass,tsc -c magenta,blue \"sass --watch src/style.scss dist/style.css\" \"tsc --watch --preserveWatchOutput --sourceMap\"",
+        "build": "rm -rf dist && tsc && sass --no-source-map src/style.scss dist/style.css",
+        "check": "tsc --noEmit && eslint . && prettier --check .",
+        "preview": "vite preview",
+        "lint": "eslint .",
+        "format": "prettier --write .",
+        "sass": "sass --watch src/style.scss dist/style.css"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/nijeff27/portfolio.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/nijeff27/portfolio/issues"
+    },
+    "homepage": "https://github.com/nijeff27/portfolio#readme",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "concurrently": "^10.1.0",
+        "eslint": "^10.17.0",
+        "eslint-config-prettier": "^10.3.0",
+        "globals": "^17.15.1",
+        "prettier": "^3.10.3",
+        "sass": "^1.109.0",
+        "typescript": "~6.0.3",
+        "typescript-eslint": "^8.79.0"
+    },
+    "private": true
+}
