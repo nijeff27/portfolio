@@ -526,6 +526,43 @@ article {
     }
 }
 
+.with-logo {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+
+    > * + * {
+        margin-top: 0;
+    }
+    > div > * + * {
+        margin-top: 18px;
+    }
+
+    @include below(620px) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+
+.logo {
+    display: grid;
+    place-items: center;
+    width: 112px;
+    aspect-ratio: 1;
+    padding: 12px;
+    border-radius: $radius;
+    background: white;
+
+    &:hover {
+        background: var(--rosewater);
+    }
+    img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+}
+
 .facts {
     padding-left: 1.4em;
     list-style: disc;

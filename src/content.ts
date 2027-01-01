@@ -28,16 +28,28 @@ export const PHOTOS: Photo[] = [
 ];
 
 export const LINKS: Link[] = [
-    { name: "GitHub", icon: "github", url: "https://www.github.com/nijeff27" },
+    { name: "GitHub", icon: "github-light", url: "https://www.github.com/nijeff27" },
+    {
+        name: "Hack Club",
+        icon: "https://cdn.simpleicons.org/hackclub/white",
+        url: "https://scrapbook.hackclub.com/jni27",
+    },
+    {
+        name: "ORCID",
+        icon: "https://cdn.simpleicons.org/orcid/white",
+        url: "https://orcid.org/0009-0008-1294-6203",
+    },
+    {
+        name: "ListenBrainz",
+        icon: "listenbrainz-light",
+        url: "https://listenbrainz.org/user/jni27",
+    },
+    { name: "Instagram", icon: "instagram-light", url: "https://www.instagram.com/jni_27" },
     {
         name: "LinkedIn",
-        icon: "linkedin",
+        icon: "linkedin-light",
         url: "https://www.linkedin.com/in/jeffrey-ni-38a99a424/",
     },
-    { name: "Hack Club", icon: "hackclub", url: "https://scrapbook.hackclub.com/jni27" },
-    { name: "ORCID", icon: "orcid", url: "https://orcid.org/0009-0008-1294-6203" },
-    { name: "Instagram", icon: "instagram", url: "https://www.instagram.com/jni_27" },
-    { name: "ListenBrainz", icon: "listenbrainz", url: "https://listenbrainz.org/user/jni27" },
 ];
 
 export const SKILLS: Skill[] = [
