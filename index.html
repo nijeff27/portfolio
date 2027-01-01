@@ -151,7 +151,10 @@
                 <div class="entries">
                     <article id="mit" class="with-logo">
                         <a class="logo" href="https://www.mit.edu" target="_blank">
-                            <img src="https://upload.wikimedia.org/wikipedia/fr/4/44/MIT_Seal.svg" alt="MIT website" />
+                            <img
+                                src="https://upload.wikimedia.org/wikipedia/fr/4/44/MIT_Seal.svg"
+                                alt="MIT website"
+                            />
                         </a>
                         <div>
                             <h3>Massachusetts Institute of Technology (MIT)</h3>
@@ -180,7 +183,11 @@
                         </div>
                     </article>
                     <article id="mates" class="with-logo">
-                        <a class="logo" href="https://static.wixstatic.com/media/bd7241_a406fa0acd364e7da4e5c2c8ceceed3f~mv2.jpg/v1/fill/w_350,h_350,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/prod%20(1).jpg" target="_blank">
+                        <a
+                            class="logo"
+                            href="https://static.wixstatic.com/media/bd7241_a406fa0acd364e7da4e5c2c8ceceed3f~mv2.jpg/v1/fill/w_350,h_350,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/prod%20(1).jpg"
+                            target="_blank"
+                        >
                             <img src="logos/mates.svg" alt="MATES website" />
                         </a>
                         <div>
@@ -207,7 +214,10 @@
                     </article>
                     <article class="with-logo">
                         <a class="logo" href="https://soe.rutgers.edu/gset" target="_blank">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Rutgers_Scarlet_Knights_logo.svg" alt="GSET website" />
+                            <img
+                                src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Rutgers_Scarlet_Knights_logo.svg"
+                                alt="GSET website"
+                            />
                         </a>
                         <div>
                             <h3>Governor's School of Engineering and Technology</h3>
@@ -233,7 +243,10 @@
                     </article>
                     <article class="with-logo">
                         <a class="logo" href="https://ulo.stanford.edu" target="_blank">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Stanford_Cardinal_logo.svg" alt="ULO website" />
+                            <img
+                                src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Stanford_Cardinal_logo.svg"
+                                alt="ULO website"
+                            />
                         </a>
                         <div>
                             <h3>Stanford University-Level Online</h3>
@@ -266,21 +279,32 @@
                     <article>
                         <h3>Live status</h3>
                         <dl>
-                            <div><dt>Proxmox</dt><dd id="stat-proxmox">Checking...</dd></div>
-                            <div><dt>Arcane</dt><dd id="stat-arcane">Checking...</dd></div>
+                            <div>
+                                <dt>Proxmox</dt>
+                                <dd id="stat-proxmox">Checking...</dd>
+                            </div>
+                            <div>
+                                <dt>Arcane</dt>
+                                <dd id="stat-arcane">Checking...</dd>
+                            </div>
                         </dl>
                         <script type="module">
-                            const show = (id, text) => (document.getElementById(id).textContent = text);
-                            const upFor = (s) => `${Math.floor(s / 86400)}d ${Math.floor((s % 86400) / 3600)}h`;
+                            const show = (id, text) =>
+                                (document.getElementById(id).textContent = text);
+                            const upFor = (s) =>
+                                `${Math.floor(s / 86400)}d ${Math.floor((s % 86400) / 3600)}h`;
                             const line = (x, what) =>
                                 x.online
                                     ? `Online for ${upFor(x.uptime)}; ${x.running} / ${x.total} ${what} running`
                                     : "Offline";
 
                             try {
-                                const response = await fetch("https://n8n.jni27.uk/webhook/homelab-status", {
-                                    signal: AbortSignal.timeout(8000),
-                                });
+                                const response = await fetch(
+                                    "https://n8n.jni27.uk/webhook/homelab-status",
+                                    {
+                                        signal: AbortSignal.timeout(8000),
+                                    }
+                                );
                                 if (!response.ok) throw new Error(response.status);
                                 const status = await response.json();
                                 show("stat-proxmox", line(status.proxmox, "VMs"));
@@ -293,7 +317,17 @@
                     </article>
                     <article>
                         <h3>About My Homelab</h3>
-                        <p>Running since September 2023. I have over 40 services running on it, including my own music server, NAS, DNS adblocker, media server, password manager, private VPN, cloud storage, image backup, automations manager, Minecraft server (where I've hosted some SMPs for my grade), LLM inferencing, experimentation with other virtual machines [like Hackintoshes and Androids], and much more! It's my haven for experimentation and where I've learned many skills like networking (I also network in real life, don't worry :)), virtualization, using the terminal, and managing so many systems and services.</p>
+                        <p>
+                            Running since September 2023. I have over 40 services running on it,
+                            including my own music server, NAS, DNS adblocker, media server,
+                            password manager, private VPN, cloud storage, image backup, automations
+                            manager, Minecraft server (where I've hosted some SMPs for my grade),
+                            LLM inferencing, experimentation with other virtual machines [like
+                            Hackintoshes and Androids], and much more! It's my haven for
+                            experimentation and where I've learned many skills like networking (I
+                            also network in real life, don't worry :)), virtualization, using the
+                            terminal, and managing so many systems and services.
+                        </p>
                     </article>
                 </div>
             </section>
@@ -306,7 +340,8 @@
                 <div class="entries">
                     <article>
                         <h3>
-                            Numerical Optimization of a Modified Thomson Problem for Modeling VSEPR Geometries
+                            Numerical Optimization of a Modified Thomson Problem for Modeling VSEPR
+                            Geometries
                         </h3>
                         <p>
                             Remember VSEPR from high school chemistry? I developed a way to find
